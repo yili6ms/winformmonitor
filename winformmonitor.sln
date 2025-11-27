@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinformMonitor", "WinformMonitor\WinformMonitor.csproj", "{E77C4821-D41B-656C-83F2-7889D8AC89DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E77C4821-D41B-656C-83F2-7889D8AC89DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E77C4821-D41B-656C-83F2-7889D8AC89DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E77C4821-D41B-656C-83F2-7889D8AC89DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E77C4821-D41B-656C-83F2-7889D8AC89DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AB383F07-EE81-4478-8543-89EF75C6844B}
+	EndGlobalSection
+EndGlobal
